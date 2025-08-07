@@ -1,1 +1,1 @@
-Branch-specific content
+This is a file added in GitNewBranch
