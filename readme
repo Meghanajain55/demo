@@ -1,0 +1,17 @@
+Problem Statement: Employee Directory Management System
+Background
+A bank wants to build a simple internal application for storing employee information. The HR team should be able to:
+• Add a new employee
+• View all employees
+• Search for an employee by ID
+• Update employee details
+• Delete an employee
+The application should follow the Model-View-Controller (MVC) architecture and store data in a MySQL database using Spring JDBC
+Template.
+5. Delete an employee.
+Functional Requirements
+The application should allow users to:
+1. Register a new employee.
+2. Display all employees.
+3. Search for an employee using Employee ID
+4. Update an employee's department or salary.
